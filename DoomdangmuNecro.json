@@ -1,0 +1,11 @@
+{
+  "id": "DoomdangmuNecro",
+  "name": "Necrobinder Doom At Player End",
+  "author": "yeondangmuxviii",
+  "description": "Shifts enemy Doom resolution to player turn end and suppresses the duplicate enemy turn-end trigger.",
+  "version": "v0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
